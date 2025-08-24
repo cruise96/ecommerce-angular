@@ -1,0 +1,19 @@
+
+
+
+<router-outlet></router-outlet>
+
+<div class="container">
+  <div id="categories">
+    <ng-container *ngIf="categories.length">
+      <h2>Categories</h2>
+      <app-category-tree (categorySelected)="filterProducts($event)" [categoryTree]="categories"></app-category-tree>
+    </ng-container>
+  </div>
+
+  <div id="products">
+    <ng-container *ngIf="products.length">
+      <app-products [products]="products"></app-products>
+    </ng-container>
+  </div>
+</div>

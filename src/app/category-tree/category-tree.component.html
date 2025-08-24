@@ -1,0 +1,16 @@
+
+<ul class="category-tree">
+    <ng-container *ngFor="let category of categoryTree">
+        <li class="category-item">
+            <label class="category-label">
+                <input type="radio" name="category" class="category-radio" (change)="onCategorySelected(category)" />
+                <span class="category-name">{{ category.category.name }}</span>
+            </label>
+        </li>
+        <app-category-tree
+            *ngIf="category.childCategories?.length"
+            (categorySelected)="onCategorySelected($event)"
+            [categoryTree]="category.childCategories">
+        </app-category-tree>
+    </ng-container>
+</ul>

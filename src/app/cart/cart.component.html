@@ -1,0 +1,33 @@
+
+<div class="cartLayout">
+    <h2>User Shopping Cart</h2>
+    <hr>
+    <div class="cartItem">
+        <mat-card *ngFor="let item of cartItems" appearance="outlined">
+            <ng-container *ngIf="item.quantity">
+                <mat-card-header class="cart-header-row">
+                    <mat-card-title>{{ item.productName }}</mat-card-title>
+                    <p> {{ item.quantity * item.price | currency }}</p>
+                </mat-card-header>
+                
+                <div class="card-details">
+                    <mat-card-subtitle>Unit Price : {{ item.price | currency }}</mat-card-subtitle>
+                    <img mat-card-image class="card-image" [src]="imageUrl" alt="{{ item.productName }}">
+                </div>
+
+                <mat-card-content>
+                    <div class="quantity-row">
+                        Quantity : 
+                        <span class="quantity-icon" (click)="decrementQuantity(item)" [class.disabled]="item.quantity == 0" [attr.disabled]="item.quantity == 0 ? true : null">
+                            <mat-icon>remove</mat-icon>
+                        </span>
+                        <b>{{ item.quantity }}</b>
+                        <span class="quantity-icon" (click)="incrementQuantity(item)">
+                            <mat-icon>add</mat-icon>
+                        </span>
+                    </div>
+                </mat-card-content>
+            </ng-container>
+        </mat-card>
+    </div>
+</div>

@@ -1,0 +1,11 @@
+.container {
+    display: flex;
+    align-items: flex-start;
+    margin-top: 15px;
+}
+#categories {
+    width: 20%;
+}
+#products {
+    width: 80%;
+}

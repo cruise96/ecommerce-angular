@@ -1,0 +1,21 @@
+.mat-toolbar {
+    background-color: #b7ddd0;
+}
+.mat-icon {
+    color: #5547c3
+}
+.mdc-button {
+  font-size: 1.3rem;
+}
+#menuBar {
+    width: 100%;
+    text-align: right;
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+}
+.btn {
+    cursor: pointer;
+    height: 50px;
+    width: 75px;
+}

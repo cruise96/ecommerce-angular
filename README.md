@@ -1,27 +1,34 @@
-# EcommerceApp
+This is a simple E-Commerce web application developed to demonstrate online shopping flow. The application consists of two main pages:
 
-This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 17.3.3.
+Home Page("/")
+-Displays a list of product categories in tree format.
+-Products filtered on basis of categories are displayed with details such as name, price, etc.
+-Users can add products to their cart directly from this page.
 
-## Development server
+Cart Page("/cart")
+-Displays the list of items the user has added to their cart.
+-Each cart item shows the product name, price, quantity, and total price.
+-Users can update the quantity or remove items from the cart.
 
-Run `ng serve` for a dev server. Navigate to `http://localhost:4200/`. The application will automatically reload if you change any of the source files.
 
-## Code scaffolding
+1.Clone this repository on your local machine, make sure you have following versions of node and npm before running the application.
 
-Run `ng generate component component-name` to generate a new component. You can also use `ng generate directive|pipe|service|class|guard|interface|enum|module`.
+Required Versions :
 
-## Build
+node --version : 20.18.0
+npm --version : 10.8.2
+nvm --version : 1.1.10
 
-Run `ng build` to build the project. The build artifacts will be stored in the `dist/` directory.
 
-## Running unit tests
+2.Once you have above versions installed, you need to download all the dependencies by navigating to project directory and running :
 
-Run `ng test` to execute the unit tests via [Karma](https://karma-runner.github.io).
+npm install
 
-## Running end-to-end tests
 
-Run `ng e2e` to execute the end-to-end tests via a platform of your choice. To use this command, you need to first add a package that implements end-to-end testing capabilities.
+3.Above command will install all dependencies and now we are good to run our application with command :
 
-## Further help
+npm start
 
-To get more help on the Angular CLI use `ng help` or go check out the [Angular CLI Overview and Command Reference](https://angular.io/cli) page.
+
+This command will run the application on port 4200
+Application will run on URL : http://localhost:4200

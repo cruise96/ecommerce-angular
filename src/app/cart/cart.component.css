@@ -1,0 +1,59 @@
+.cartLayout {
+    padding: 15px;
+    max-width: 50%;
+    margin: auto;
+}
+.cartItem {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 10px;
+}
+hr {
+  border: none;
+  border-top: 2px solid #888;
+  margin: 1rem 0;
+}
+mat-card {
+  border: 1px solid black;
+  box-shadow: 0 4px 16px rgba(25, 118, 210, 0.10);
+}
+.card-details {
+  padding: 0px 16px;
+}
+
+.cart-header-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.card-image {
+    max-height: 150px;
+    max-width: 200px;
+    margin-bottom: 15px;
+}
+.quantity-row {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+.quantity-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 20px;
+  height: 24px;
+  cursor: pointer;
+}
+.quantity-icon .mat-icon {
+  font-size: 18px;
+  width: 18px;
+  height: 18px;
+  line-height: 18px;
+}
+
+.quantity-icon.disabled {
+  opacity: 0.5;
+  pointer-events: none;
+  cursor: not-allowed;
+}
